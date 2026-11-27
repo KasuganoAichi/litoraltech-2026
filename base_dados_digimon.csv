@@ -1,0 +1,477 @@
+ID,NOME,ATRIBUTO,NÍVEL,TIPO,COR
+1,Kuramon,Informação,Bebê,Não Identificado,Roxo
+2,Choromon,Informação,Bebê,Máquina,Cinza
+3,Dodomon,Informação,Bebê,Gosma,"Branco, Roxo"
+4,Pabumon,Informação,Bebê,Gosma,Verde
+5,Punimon,Informação,Bebê,Gosma,Vermellho
+6,Botamon,Informação,Bebê,Gosma,Preto
+7,Poyomon,Informação,Bebê,Gosma,Branco
+8,Kapurimon,Informação,Treinamento,Menor,"Azul, Cinza"
+9,Koromon,Informação,Treinamento,Menor,Rosa
+10,Tanemon,Informação,Treinamento,Bulbo,"Branco, Verde"
+11,Tsunomon,Informação,Treinamento,Menor,"Branco, Laranja, Preto"
+12,Tsumemon,Informação,Treinamento,Não Identificado,Azul
+13,Tokomon,Informação,Treinamento,Menor,Branco
+14,Dorimon,Informação,Treinamento,Menor,"Branco, Roxo"
+15,Nyaromon,Informação,Treinamento,Menor,"Amarelo, Roxo"
+16,Pagumon,Informação,Treinamento,Menor,Cinza
+17,Yokomon,Informação,Treinamento,Bulbo,"Rosa, Verde"
+18,Bukamon,Informação,Treinamento,Menor,"Branco, Marrom"
+19,Mochimon,Informação,Treinamento,Menor,Rosa
+20,Wanyamon,Informação,Treinamento,Menor,Azul
+21,Agumon,Vacina,Novato,Réptil,Amarelo
+22,Kudamon,Vacina,Novato,Fera Sagrada,Branco
+23,Gomamon,Vacina,Novato,Fera Marinha,"Branco, Roxo"
+24,Coronamon,Vacina,Novato,Fera,Vermelho
+25,Zubamon,Vacina,Novato,Arma,Dourado
+26,Solarmon,Vacina,Novato,Máquina,Laranja
+27,Terriermon,Vacina,Novato,Fera,"Branco, Verde"
+28,Tentomon,Vacina,Novato,Inseto,"Verde, Vermelho"
+29,ToyAgumon,Vacina,Novato,Marionete,"Amarelo, Azul, Verde, Vermelho"
+30,Tapirmon,Vacina,Novato,Fera Sagrada,"Cinza, Marrom"
+31,Hyokomon,Vacina,Novato,Bebê Pássaro,"Amarelo, Branco"
+32,Biyomon,Vacina,Novato,Bebê Pássaro,"Azul, Rosa"
+33,Falcomon,Vacina,Novato,Pássaro,"Preto, Roxo"
+34,Plotmon,Vacina,Novato,Mamífero,"Amarelo, Branco"
+35,Bearmon,Vacina,Novato,Fera,"Azul, Preto"
+36,Penmon,Vacina,Novato,Pássaro,"Azul, Branco"
+37,Monodramon,Vacina,Novato,Minidragão,"Amarelo, Roxo, Vermelho"
+38,Ryudamon,Vacina,Novato,Fera,"Amarelo, Preto, Roxo"
+39,Lucemon,Vacina,Novato,Anjo,Branco
+40,Elecmon,Dados,Novato,Mamífero,"Azul, Vermelho"
+41,Gaomon,Dados,Novato,Fera,"Azul, Branco, Vermelho"
+42,Crabmon,Dados,Novato,Crustáceo,"Azul, Vermelho"
+43,Gabumon,Dados,Novato,Réptil,"Amarelo, Azul, Branco"
+44,Kamemon,Dados,Novato,Andróide,"Azul, Laranja, Verde"
+45,Kokuwamon,Dados,Novato,Máquina,Preto
+46,Gotsumon,Dados,Novato,Minério,Cinza
+47,Kotemon,Dados,Novato,Réptil,"Azul, Vermelho"
+48,Shoutmon,Dados,Novato,Minidragão,"Branco, Vermelho"
+49,Dracomon,Dados,Novato,Dragão,"Branco, Verde"
+50,Dorumon,Dados,Novato,Fera,"Branco, Roxo, Vermelho"
+51,Patamon,Dados,Novato,Mamífero,"Amarelo, Branco"
+52,Huckmon,Dados,Novato,Minidragão,"Branco, Vermelho"
+53,Palmon,Dados,Novato,Vegetação,"Rosa, Verde"
+54,Floramon,Dados,Novato,Vegetação,"Verde, Vermelho"
+55,Muchomon,Dados,Novato,Pássaro,"Amarelo, Vermelho"
+56,Lalamon,Dados,Novato,Vegetação,"Amarelo, Rosa, Verde"
+57,Lunamon,Dados,Novato,Mamífero,"Azul, Branco, Rosa"
+58,Renamon,Dados,Novato,Homem Fera,"Amarelo, Branco, Roxo"
+59,Lopmon,Dados,Novato,Fera,"Marrom, Roxo"
+60,Impmon,Vírus,Novato,Pequeno Demônio,"Roxo, Vermelho"
+61,Otamamon,Vírus,Novato,Anfíbio,Azul
+62,Gazimon,Vírus,Novato,Mamífero,Cinza
+63,Gizamon,Vírus,Novato,Animal Marinho,"Branco, Laranja"
+64,Guilmon,Vírus,Novato,Réptil,"Branco, Vermelho"
+65,Goblimon,Vírus,Novato,Demônio,"Azul, Verde"
+66,Shamamon,Vírus,Novato,Demônio,"Marrom, Verde"
+67,Syakomon,Vírus,Novato,Crustáceo,"Rosa, Verde"
+68,SnowGoblimon,Vírus,Novato,Demônio,"Azul, Marrom"
+69,Chuumon,Vírus,Novato,Fera,Rosa
+70,Dracmon,Vírus,Novato,Morto-Vivo,"Azul, Cinza, Preto"
+71,Hagurumon,Vírus,Novato,Máquina,"Amarelo, Preto"
+72,PicoDevimon,Vírus,Novato,Pequeno Demônio,Azul
+73,Funbeemon,Vírus,Novato,Inseto,"Amarelo, Marrom"
+74,Betamon,Vírus,Novato,Anfíbio,"Verde, Vermelho"
+75,Mushroomon,Vírus,Novato,Vegetação,"Branco, Rosa, Roxo"
+76,Armadillomon,Livre,Novato,Mamífero,"Amarelo, Roxo"
+77,Vmon,Livre,Novato,Minidragão,Azul
+78,Hawkmon,Livre,Novato,Pássaro,"Branco, Vermelho"
+79,Wormmon,Livre,Novato,Larva,"Verde, Rosa"
+80,Keramon,Desconhecido,Novato,Não Identificado,"Azul, Verde"
+81,Aegiomon,Vacina,Campeão,Divindade,"Branco, Marrom, Vermelho"
+82,Ikkakumon,Vacina,Campeão,Fera Marinha,Branco
+83,Airdramon,Vacina,Campeão,Fera Mítica,"Azul, Vermelho"
+84,Angemon,Vacina,Campeão,Anjo,"Azul, Branco"
+85,Kabuterimon,Vacina,Campeão,Inseto,"Azul, Preto"
+86,Gargomon,Vacina,Campeão,Homem Fera,"Branco, Marrom, Verde"
+87,Garurumon,Vacina,Campeão,Fera,"Azul, Branco"
+88,Ginryumon,Vacina,Campeão,Fera Dragão,"Amarelo, Preto, Roxo"
+89,Grizzmon,Vacina,Campeão,Fera,"Roxo, Vermelho"
+90,Greymon,Vacina,Campeão,Dinossauro,"Azul, Laranja, Marrom"
+91,Coredramon (Blue),Vacina,Campeão,Dragão,Azul
+92,GeoGreymon,Vacina,Campeão,Dinossauro,"Azul, Laranja, Marrom"
+93,Strikedramon,Vacina,Campeão,Homem Dragão,"Branco, Roxo"
+94,Snimon,Vacina,Campeão,Inseto,Verde
+95,Zubaeagermon,Vacina,Campeão,Arma,Dourado
+96,Sorcerimon,Vacina,Campeão,Feiticeiro,"Azul, Branco"
+97,Tailmon,Vacina,Campeão,Fera Sagrada,"Amarelo, Branco"
+98,Dobermon,Vacina,Campeão,Fera Sombria,"Preto, Marrom"
+99,Birdramon,Vacina,Campeão,Pássaro Gigante,Vermelho
+100,Firamon,Vacina,Campeão,Fera,Vermelho
+101,Vdramon,Vacina,Campeão,Dragão Mítico,"Azul, Branco"
+102,Buraimon,Vacina,Campeão,Homem Pássaro," Amarelo, Marrom, Vermelho"
+103,Peckmon,Vacina,Campeão,Pássaro,"Amarelo, Roxo"
+104,Mojyamon,Vacina,Campeão,Animal Raro,Branco
+105,Frigimon,Vacina,Campeão,Gelo-Neve,Branco
+106,Unimon,Vacina,Campeão,Fera Mítica,"Branco, Preto"
+107,Raptordramon,Vacina,Campeão,Andróide,"Amarelo, Azul, Cinza"
+108,Deputymon,Vacina,Campeão,Mutante,"Azul, Cinza, Marrom"
+109,Leomon,Vacina,Campeão,Homem Fera,"Laranja, Marrom"
+110,Reppamon,Vacina,Campeão,Fera Sagrada,"Azul, Branco, Preto"
+111,Icemon,Dados,Campeão,Gelo-Neve,Azul
+112,Wizardmon,Dados,Campeão,Feiticeiro,"Azul, Marrom"
+113,Witchmon,Dados,Campeão,Feiticeiro," Preto, Vermelho"
+114,Gaogamon,Dados,Campeão,Fera,"Azul, Vermelho"
+115,Gawappamon,Dados,Campeão,Andróide," Laranja, Verde"
+116,Kiwimon,Dados,Campeão,Pássaro Ancestral,"Branco, Marrom, Verde"
+117,Kyubimon,Dados,Campeão,Fera Misteriosa,"Amarelo, Branco"
+118,Clockmon,Dados,Campeão,Máquina,"Amarelo, Branco, Vermelho"
+119,Centarumon,Dados,Campeão,Homem Fera,"Cinza, Marrom, Roxo"
+120,Sunflowmon,Dados,Campeão,Vegetação,"Amarelo, Verde"
+121,Seadramon,Dados,Campeão,Aquático,"Amarelo, Azul"
+122,Coelamon,Dados,Campeão,Peixe Ancestral,"Branco, Cinza"
+123,Shellmon,Dados,Campeão,Molusco,"Cinza, Rosa, Verde"
+124,Starmon,Dados,Campeão,Mutante,"Branco, Preto, Roxo"
+125,Tankmon,Dados,Campeão,Andróide,"Cinza, Marrom, Verde"
+126,MudFrigimon,Dados,Campeão,Mutante,Marrom
+127,Dinohumon,Dados,Campeão,Homem Dragão,"Cinza, Verde"
+128,Tyrannomon,Dados,Campeão,Dinossauro,"Branco, Vermelho"
+129,Turuiemon,Dados,Campeão,Homem Fera,"Amarelo, Cinza, Roxo"
+130,Togemon,Dados,Campeão,Vegetação,"Verde, Vermelho"
+131,Drimogemon,Dados,Campeão,Fera,"Branco, Roxo"
+132,Dorugamon,Dados,Campeão,Fera Dragão,"Branco, Roxo, Vermelho"
+133,Baohuckmon,Dados,Campeão,Dinossauro,"Branco, Vermelho"
+134,Blimpmon,Dados,Campeão,Máquina,Marrom
+135,Meramon,Dados,Campeão,Fogo,"Amarelo, Laranja, Vermelho"
+136,Monochromon,Dados,Campeão,Dragão De Armadura,"Branco, Cinza"
+137,Lekismon,Dados,Campeão,Homem Fera,"Azul, Branco"
+138,IceDevimon,Vírus,Campeão,Anjo Sombrio,"Branco, Rosa"
+139,Wendimon,Vírus,Campeão,Homem Fera,"Marrom, Vermelho, Verde"
+140,Woodmon,Vírus,Campeão,Vegetação,Marrom
+141,Orgemon,Vírus,Campeão,Demônio,"Branco, Verde"
+142,Octomon,Vírus,Campeão,Molusco,"Marrom, Vermelho"
+143,Guardromon,Vírus,Campeão,Máquina,Marrom
+144,KaratsukiNumemon,Vírus,Campeão,Crustáceo,"Azul, Branco, Verde"
+145,Growlmon,Vírus,Campeão,Dragão Sombrio,"Preto, Vermelho"
+146,Kuwagamon,Vírus,Campeão,Inseto,Laranja
+147,Gekomon,Vírus,Campeão,Anfíbio,"Amarelo, Verde"
+148,Geremon,Vírus,Campeão,Molusco,Amarelo
+149,Coredramon (Green),Vírus,Campeão,Dragão,Verde
+150,GoldNumemon,Vírus,Campeão,Mutante,Dourado
+151,Golemon,Vírus,Campeão,Mineral,Amarelo
+152,Cyclonemon,Vírus,Campeão,Homem Dragão,"Amarelo, Marrom"
+153,Sangloupmon,Vírus,Campeão,Fera Sombria,Roxo
+154,Sukamon,Vírus,Campeão,Anormal,Amarelo
+155,Tuskmon,Vírus,Campeão,Dinossauro,"Preto, Verde"
+156,Devimon,Vírus,Campeão,Anjo Sombrio,"Preto, Vermelho"
+157,Deltamon,Vírus,Campeão,Composto,"Azul, Branco"
+158,Dokugumon,Vírus,Campeão,Inseto,"Branco, Preto, Vermelho"
+159,Nanimon,Vírus,Campeão,Invasor,"Marrom, Vermelho"
+160,Numemon,Vírus,Campeão,Molusco,Verde
+161,Bakemon,Vírus,Campeão,Fantasma,Branco
+162,Hyogamon,Vírus,Campeão,Gelo-Neve,Azul
+163,Fugamon,Vírus,Campeão,Demônio,"Marrom, Vermelho"
+164,Flymon,Vírus,Campeão,Inseto,"Amarelo, Rosa"
+165,PlatinumSukamon,Vírus,Campeão,Mutante,Platina
+166,BlackTailmon,Vírus,Campeão,Fera Sombria,"Preto, Roxo"
+167,Vegiemon,Vírus,Campeão,Vegetação Carnívora,Verde
+168,Minotarumon,Vírus,Campeão,Homem Fera,"Cinza, Marrom"
+169,Musyamon,Vírus,Campeão,Feiticeiro,"Roxo, Verde, Vermelho"
+170,Mekanorimon,Vírus,Campeão,Máquina,Cinza
+171,Raremon,Vírus,Campeão,Morto-Vivo,Cinza
+172,Waspmon,Vírus,Campeão,Andróide,"Amarelo, Vermelho"
+173,Aquilamon,Livre,Campeão,Pássaro Gigante,Vermelho
+174,Ankylomon,Livre,Campeão,Dragão De Armadura,Amarelo
+175,XVmon,Livre,Campeão,Dragão Mítico,Azul
+176,Guardromon (Gold),Livre,Campeão,Máquina,Dourado
+177,Stingmon,Livre,Campeão,Inseto,Verde
+178,Kurisarimon,Desconhecido,Campeão,Não Identificado,Roxo
+179,Submarimon,Livre,Armadura,Aquático,"Branco, Roxo"
+180,Shurimon,Livre,Armadura,Mutante,"Verde, Preto"
+181,Digmon,Livre,Armadura,Inseto,"Amarelo, Cinza"
+182,Nefertimon,Livre,Armadura,Fera Sagrada,"Amarelo, Branco"
+183,Flamedramon,Livre,Armadura,Homem Dragão,"Azul, Vermelho"
+184,Pegasusmon,Livre,Armadura,Fera Sagrada,Laranja
+185,Halsemon,Livre,Armadura,Fera,"Cinza, Vermelho"
+186,Lighdramon,Livre,Armadura,Fera,"Azul, Preto"
+187,Agnimon,Variável,Híbrido,Feiticeiro,"Cinza, Preto, Vermelho"
+188,Lobomon,Variável,Híbrido,Guerreiro,"Azul, Branco, Cinza"
+189,Lanamon,Variável,Híbrido,Fada,"Azul, Vermelho"
+190,BurningGreymon,Variável,Híbrido,Dragão Sombrio,"Cinza, Preto, Vermelho"
+191,Calmaramon,Variável,Híbrido,Aquático,"Branco, Roxo"
+192,KendoGarurumon,Variável,Híbrido,Andróide,"Amarelo, Azul, Branco"
+193,Aegiochusmon,Vacina,Perfeito,Divindade,"Marrom, Vermelho"
+194,Aegiochusmon: Green,Vacina,Perfeito,Divindade,"Marrom, Verde"
+195,Aegiochusmon: Dark,Vacina,Perfeito,Divindade,"Marrom, Preto"
+196,Aegiochusmon: Blue,Vacina,Perfeito,Divindade,"Azul, Marrom"
+197,Aegiochusmon: Holy,Vacina,Perfeito,Divindade,"Amarelo, Marrom"
+198,AtlurKabuterimon,Vacina,Perfeito,Inseto,"Preto, Vermelho"
+199,Andromon,Vacina,Perfeito,Andróide,Cinza
+200,Wingdramon,Vacina,Perfeito,Dragão Dos Céus,"Azul, Vermelho"
+201,AeroVdramon,Vacina,Perfeito,Dragão Sagrado,"Azul, Branco, Vermelho"
+202,ExTyrannomon,Vacina,Perfeito,Marionete,"Branco, Rosa"
+203,Angewomon,Vacina,Perfeito,Alto Anjo,"Branco, Rosa"
+204,Garudamon,Vacina,Perfeito,Homem Pássaro,Laranja
+205,GrapLeomon,Vacina,Perfeito,Homem Fera,"Branco, Laranja, Preto"
+206,Grademon,Vacina,Perfeito,Guerreiro,Dourado
+207,GreatGrizzmon,Vacina,Perfeito,Homem Fera,"Roxo, Vermelho"
+208,Cerberusmon,Vacina,Perfeito,Fera Sombria,Preto
+209,Cerberusmon WM,Vacina,Perfeito,Feiticeiro,Preto
+210,Cyberdramon,Vacina,Perfeito,Andróide,"Cinza, Vermelho"
+211,Jewelbeemon,Vacina,Perfeito,Inseto,"Verde, Vermelho"
+212,Zudomon,Vacina,Perfeito,Fera Marinha,"Cinza, Laranja, Verde"
+213,Chirinmon,Vacina,Perfeito,Fera Sagrada,"Branco, Marrom, Verde"
+214,Duramon,Vacina,Perfeito,Arma,Dourado
+215,Parrotmon,Vacina,Perfeito,Pássaro Gigante,"Amarelo, Verde"
+216,Panjyamon,Vacina,Perfeito,Homem Fera,Azul
+217,Hisyaryumon,Vacina,Perfeito,Fera Dragão,"Amarelo, Cinza, Vermelho"
+218,Butenmon,Vacina,Perfeito,Divindade,"Azul, Vermelho"
+219,Flaremon,Vacina,Perfeito,Homem Ferra,Laranja
+220,Whamon,Vacina,Perfeito,Animal Marinho,"Azul, Marrom"
+221,HolyAngemon,Vacina,Perfeito,Alto Anjo,"Branco, Roxo"
+222,Mammothmon,Vacina,Perfeito,Fera Ancestral,"Cinza, Marrom"
+223,MetalGreymon,Vacina,Perfeito,Andróide,"Azul, Cinza, Laranja"
+224,Monzaemon,Vacina,Perfeito,Marionete,Amarelo
+225,Yatagaramon,Vacina,Perfeito,Pássaro Misterioso,"Preto, Roxo"
+226,RizeGreymon,Vacina,Perfeito,Andróide,"Azul, Cinza, Laranja, Vermelho"
+227,Rapidmon,Vacina,Perfeito,Andróide,"Cinza, Verde"
+228,LoaderLeomon,Vacina,Perfeito,Máquina,"Amarelo, Cinza"
+229,WereGarurumon,Vacina,Perfeito,Homem Fera,"Azul, Branco, Marrom"
+230,Anomalocarimon,Dados,Perfeito,Crustáceo Ancestral,"Cinza, Marrom"
+231,Enbarrmon,Dados,Perfeito,Morto-Vivo,Cinza
+232,Antylamon,Dados,Perfeito,Fera Sagrada,"Marrom, Rosa"
+233,Meteormon,Dados,Perfeito,Minério,Cinza
+234,OmegaShoutmon,Dados,Perfeito,Homem Dragão,Dourado
+235,Chimairamon,Dados,Perfeito,Composto,"Branco, Cinza, Laranja"
+236,CatchMamemon,Dados,Perfeito,Mutante,"Cinza, Vermelho"
+237,Crescemon,Dados,Perfeito,Feiticeiro,"Amarelo, Cinza, Rosa"
+238,SuperStarmon,Dados,Perfeito,Mutante,"Amarelo, Branco"
+239,SkullBaluchimon,Dados,Perfeito,Morto-Vivo,Azul
+240,SaviorHuckmon,Dados,Perfeito,Homem Dragão,"Branco, Vermelho"
+241,Sirenmon,Dados,Perfeito,Divindade,"Azul, Branco, Verde"
+242,Taomon,Dados,Perfeito,Feiticeiro,"Amarelo, Branco, Roxo"
+243,Digitamamon,Dados,Perfeito,Perfeito,"Branco, Preto, Verde"
+244,DeathMeramon,Dados,Perfeito,Fogo,"Azul, Cinza"
+245,Deramon,Dados,Perfeito,Pássaro,"Azul, Verde"
+246,Triceramon,Dados,Perfeito,Ceratopsia,"Cinza, Verde"
+247,Doruguremon,Dados,Perfeito,Fera Dragão,"Branco, Preto, Vermelho"
+248,Knightmon,Dados,Perfeito,Guerreiro,"Amarelo, Cinza, Roxo"
+249,Divermon,Dados,Perfeito,Homem Fera Aquática,"Azul, Branco"
+250,Pandamon,Dados,Perfeito,Marionete,"Branco, Preto"
+251,Pumpkinmon,Dados,Perfeito,Marionete,"Branco, Laranja"
+252,BigMamemon,Dados,Perfeito,Mutante,"Cinza, Vermelho"
+253,Piximon,Dados,Perfeito,Fada,"Branco, Rosa"
+254,Hippogryphomon,Dados,Perfeito,Fera Mística,"Azul, Branco"
+255,Brachiomon,Dados,Perfeito,Plesiossauro,"Azul, Laranja"
+256,Volcanomon,Dados,Perfeito,Andróide,"Cinza, Verde"
+257,MasterBlimpmon,Dados,Perfeito,Máquina,"Azul, Cinza"
+258,MachGaogamon,Dados,Perfeito,Andróide,"Azul, Branco, Cinza"
+259,Mamemon,Dados,Perfeito,Mutante,"Cinza, Vermelho"
+260,MegaSeadramon,Dados,Perfeito,Aquático,"Azul, Amarelo, Vermelho"
+261,MetalMamemon,Dados,Perfeito,Andróide,"Cinza, Vermelho"
+262,Lilamon,Dados,Perfeito,Fada,"Branco, Rosa"
+263,Lilymon,Dados,Perfeito,Fada,"Rosa, Verde"
+264,Locomon,Dados,Perfeito,Máquina,Azul
+265,Astamon,Vírus,Perfeito,Feiticeiro,"Cinza, Roxo"
+266,Arukenimon,Vírus,Perfeito,Fera Sombria,"Branco, Roxo, Vermelho"
+267,Myotismon,Vírus,Perfeito,Morto-Vivo,"Roxo, Vermelho"
+268,Etemon,Vírus,Perfeito,Marionete,"Branco, Laranja"
+269,Okuwamon,Vírus,Perfeito,Inseto,Cinza
+270,Orochimon,Vírus,Perfeito,Dragão Sombrio,"Branco, Cinza"
+271,Gerbemon,Vírus,Perfeito,Mutante,"Rosa, Verde"
+272,Gigadramon,Vírus,Perfeito,Andróide,"Cinza, Roxo"
+273,Cannonbeemon,Vírus,Perfeito,Andróide,"Amarelo, Azul, Preto"
+274,Groundramon,Vírus,Perfeito,Dragão De Terra,"Verde, Vermelho"
+275,Sharkmon,Vírus,Perfeito,Andróide,"Azul, Roxo"
+276,Shaujinmon,Vírus,Perfeito,Feiticeiro,"Cinza, Verde"
+277,Cherrymon,Vírus,Perfeito,Vegetação,"Marrom, Verde"
+278,SkullGreymon,Vírus,Perfeito,Morto-Vivo,"Branco, Laranja"
+279,Skullsatamon,Vírus,Perfeito,Morto-Vivo,"Preto, Vermelho"
+280,SkullSeadramon,Vírus,Perfeito,Morto-Vivo,"Branco, Verde"
+281,DarkSuperStarmon,Vírus,Perfeito,Mutante,"Cinza, Roxo"
+282,Dagomon,Vírus,Perfeito,Homem Fera Aquática,"Azul, Vermelho"
+283,Tankdramon,Vírus,Perfeito,Máquina,"Azul, Cinza, Verde"
+284,ShogunGekomon,Vírus,Perfeito,Anfíbio,"Amarelo, Laranja"
+285,Datamon,Vírus,Perfeito,Máquina,Cinza
+286,Phantomon,Vírus,Perfeito,Fantasma,"Branco, Vermelho"
+287,BlackKingNumemon,Vírus,Perfeito,Molusco,Cinza
+288,BlueMeramon,Vírus,Perfeito,Fogo,Azul
+289,Vademon,Vírus,Perfeito,Alien,Rosa
+290,Matadormon,Vírus,Perfeito,Morto-Vivo,"Rosa, Vermelho"
+291,Mummymon,Vírus,Perfeito,Morto-Vivo,"Branco, Roxo"
+292,Mistymon,Vírus,Perfeito,Guerreiro Mágico,"Branco, Roxo, Vermelho"
+293,Megadramon,Vírus,Perfeito,Andróide,"Cinza, Vermelho"
+294,WarGrowlmon,Vírus,Perfeito,Andróide,"Cinza, Preto, Vermelho"
+295,MetalTyrannomon,Vírus,Perfeito,Andróide,Cinza
+296,Lucemon CM,Vírus,Perfeito,Rei Maligno,"Branco, Marrom"
+297,LadyDevimon,Vírus,Perfeito,Anjo Sombrio,Preto
+298,Wisemon,Vírus,Perfeito,Feiticeiro,Preto
+299,WaruSeadramon,Vírus,Perfeito,Aquático,"Cinza, Verde, Vermelho"
+300,Shakkoumon,Livre,Perfeito,Mutante,"Amarelo, Cinza"
+301,Silphymon,Livre,Perfeito,Homem Fera,"Branco, Vermelho"
+302,Dinobeemon,Livre,Perfeito,Mutante,"Azul, Cinza, Verde"
+303,Paildramon,Livre,Perfeito,Homem Dragão,"Azul, Cinza, Verde"
+304,Infermon,Desconhecido,Perfeito,Não Identificado,"Branco, Vermelho"
+305,Aldamon,Variável,Híbrido,Feiticeiro,"Amarelo, Vermelho"
+306,Beowolfmon,Variável,Híbrido,Guerreiro,"Amarelo, Branco"
+307,Apollomon,Vacina,Extremo,Divindade,"Amarelo, Laranja, Vermelho"
+308,Alphamon,Vacina,Extremo,Cavaleiro Sagrado,"Amarelo, Preto"
+309,UlforceVdramon,Vacina,Extremo,Cavaleiro Sagrado,"Azul, Cinza"
+310,Varodurumon,Vacina,Extremo,Pássaro Sagrado,Branco
+311,Venusmon,Vacina,Extremo,Divindade,"Amarelo, Branco"
+312,WarGreymon,Vacina,Extremo,Homem Dragão,"Cinza, Laranja"
+313,Ouryumon,Vacina,Extremo,Fera Dragão,"Amarelo, Marrom, Preto"
+314,Ophanimon,Vacina,Extremo,Super Anjo,"Amarelo, Verde"
+315,ClavisAngemon,Vacina,Extremo,Virtude,"Branco, Vermelho"
+316,Craniamon,Vacina,Extremo,Cavaleiro Sagrado,"Cinza, Roxo"
+317,Eaglemon,Vacina,Extremo,Pássaro Gigante,Amarelo
+318,Chronomon HM,Vacina,Extremo,Homem Pássaro,"Branco, Vermelho"
+319,Cherubimon (Vice),Vacina,Extremo,Cherub,"Azul, Roxo, Verde"
+320,Cherubimon (Virtue),Vacina,Extremo,Cherub,"Amarelo, Branco, Rosa"
+321,Goddramon,Vacina,Extremo,Dragão Sagrado,"Amarelo, Branco"
+322,ShineGreymon,Vacina,Extremo,Dragão Brilhante,"Amarelo, Branco, Vermelho"
+323,Justimon,Vacina,Extremo,Andróide,"Branco, Roxo"
+324,SkullMammothmon,Vacina,Extremo,Morto-Vivo,"Amarelo, Branco"
+325,SlashAngemon,Vacina,Extremo,Grande Anjo,"Azul, Cinza"
+326,Sleipmon,Vacina,Extremo,Cavaleiro Sagrado,"Amarelo, Vermelho"
+327,Slayerdramon,Vacina,Extremo,Homem Dragão,Cinza
+328,Seraphimon,Vacina,Extremo,Serafim,"Amarelo, Azul, Cinza"
+329,MegaGargomon,Vacina,Extremo,Máquina,"Cinza, Verde"
+330,Durandamon,Vacina,Extremo,Espada Sagrada,Amarelo
+331,Neptunemon,Vacina,Extremo,Divindade,"Azul, Roxo"
+332,HiAndromon,Vacina,Extremo,Andróide,Preto
+333,BanchoLeomon,Vacina,Extremo,Homem Fera,"Amarelo, Preto"
+334,HeraklesKabuterimon,Vacina,Extremo,Inseto,Amarelo
+335,Hououmon,Vacina,Extremo,Fera Sagrada,Amarelo
+336,Holydramon,Vacina,Extremo,Dragão Sagrado,Rosa
+337,Mastemon,Vacina,Extremo,Anjo,"Branco, Preto"
+338,MarineAngemon,Vacina,Extremo,Fada,Rosa
+339,Marsmon,Vacina,Extremo,Divindade,"Preto, Vermelho"
+340,Jupitermon,Vacina,Extremo,Divindade,"Amarelo, Branco"
+341,Ravemon,Vacina,Extremo,Andróide,"Preto, Roxo"
+342,UltimateBrachiomon,Dados,Extremo,Andróide,Cinza
+343,Vulcanusmon,Dados,Extremo,Divindade,Vermelho
+344,Gankoomon,Dados,Extremo,Cavaleiro Sagrado,"Branco, Preto"
+345,Kuzuhamon,Dados,Extremo,Divindade,Roxo
+346,GroundLocomon,Dados,Extremo,Máquina,"Azul, Cinza"
+347,Gryphomon,Dados,Extremo,Fera Mística,Amarelo
+348,Ceresmon,Dados,Extremo,Divindade,"Marrom, Verde"
+349,Ceresmon Medium,Dados,Extremo,Divindade,"Marrom, Verde"
+350,SaberLeomon,Dados,Extremo,Fera Ancestral,"Amarelo, Vermelho"
+351,Sakuyamon,Dados,Extremo,Divindade,"Amarelo, Roxo"
+352,Jesmon,Dados,Extremo,Cavaleiro Sagrado,"Branco, Vermelho"
+353,Jumbogamemon,Dados,Extremo,Andróide,"Verde, Vermelho"
+354,Dianamon,Dados,Extremo,Divindade,"Azul, Branco"
+355,Dynasmon,Dados,Extremo,Cavaleiro Sagrado,"Azul, Branco"
+356,Duftmon,Dados,Extremo,Cavaleiro Sagrado,"Branco, Preto"
+357,Duftmon LM,Dados,Extremo,Cavaleiro Sagrado,"Branco, Preto"
+358,Dorugoramon,Dados,Extremo,Fera Dragão,"Azul, Cinza"
+359,PileVolcamon,Dados,Extremo,Andróide,"Cinza, Preto"
+360,PrinceMamemon,Dados,Extremo,Mutante,"Amarelo, Vermelho"
+361,Plesiomon,Dados,Extremo,Plesiossauro,"Branco, Roxo"
+362,Boltmon,Dados,Extremo,Andróide,Verde
+363,MirageGaogamon,Dados,Extremo,Fera Cavaleira,"Azul, Cinza"
+364,MetalGarurumon,Dados,Extremo,Andróide,"Amarelo, Azul"
+365,MetalSeadramon,Dados,Extremo,Andróide,"Amarelo, Cinza"
+366,MedievalDukemon,Dados,Extremo,Guerreiro,"Branco, Vermelho"
+367,Rosemon,Dados,Extremo,Fada,Vermelho
+368,Lotosmon,Dados,Extremo,Fada,"Branco, Roxo"
+369,Avengekidmon,Vírus,Extremo,Homem Dragão,Preto
+370,Ebemon,Vírus,Extremo,Andróide,Branco
+371,VenomMyotismon,Vírus,Extremo,Fera Sombria,Vermelho
+372,AncientWisemon,Vírus,Extremo,Mutante Ancestral,Verde
+373,Gaiomon,Vírus,Extremo,Homem Dragão,Preto
+374,ChaosDukemon,Vírus,Extremo,Cavaleiro Sombrio,"Cinza, Roxo"
+375,Chaosdramon,Vírus,Extremo,Máquina,Vermelho
+376,Callismon,Vírus,Extremo,Fera Sombria,Roxo
+377,Gundramon,Vírus,Extremo,Máquina,Cinza
+378,KingEtemon,Vírus,Extremo,Marionete,Amarelo
+379,Grandracmon,Vírus,Extremo,Fera Sombria,"Preto, Vermelho"
+380,Chronomon DM,Vírus,Extremo,Homem Dragão,"Azul, Vermelho"
+381,Zanbamon,Vírus,Extremo,Feiticeiro,"Amarelo, Preto"
+382,ZombiePlutomon,Vírus,Extremo,Morto-Vivo,"Preto, Vermelho"
+383,Darkdramon,Vírus,Extremo,Andróide,"Amarelo, Azul"
+384,Tigervespamon,Vírus,Extremo,Andróide,"Amarelo, Preto"
+385,Titamon,Vírus,Extremo,Divindade,Verde
+386,TyrantKabuterimon,Vírus,Extremo,Inseto,Roxo
+387,Creepymon,Vírus,Extremo,Rei Maligno,"Roxo, Vermelho"
+388,Dukemon,Vírus,Extremo,Cavaleiro Sagrado,"Branco, Vermelho"
+389,Bacchusmon,Vírus,Extremo,Divindade,Rosa
+390,Bacchusmon DM,Vírus,Extremo,Divindade,Rosa
+391,Barbamon,Vírus,Extremo,Rei Maligno,"Roxo, Vermelho"
+392,Piedmon,Vírus,Extremo,Feiticeiro,"Amarelo, Verde, Vermelho"
+393,Pinochimon,Vírus,Extremo,Marionete,Marrom
+394,Pharaohmon,Vírus,Extremo,Feiticeiro,Amarelo
+395,Pukumon,Vírus,Extremo,Mutante,"Azul, Cinza"
+396,PlatinumNumemon,Vírus,Extremo,Mutante,Cinza
+397,Plutomon,Vírus,Extremo,Divindade,"Preto, Vermelho"
+398,Breakdramon,Vírus,Extremo,Máquina Dragão,"Marrom, Verde"
+399,MaloMyotismon,Vírus,Extremo,Rei Maligno,"Branco, Roxo"
+400,Beelstarmon,Vírus,Extremo,Feiticeiro,Preto
+401,Beelzebumon,Vírus,Extremo,Rei Maligno,Preto
+402,Belphemon SM,Vírus,Extremo,Rei Maligno,"Marrom, Roxo"
+403,Magnakidmon,Vírus,Extremo,Homem Dragão,Vermelho
+404,Minervamon,Vírus,Extremo,Divindade,"Amarelo, Azul"
+405,Millenniummon,Vírus,Extremo,Composto,"Amarelo, Preto"
+406,Mugendramon,Vírus,Extremo,Máquina,Cinza
+407,Megidramon,Vírus,Extremo,Dragão Sombrio,Vermelho
+408,MetalEtemon,Vírus,Extremo,Andróide,Cinza
+409,Mercurymon,Vírus,Extremo,Divindade,"Marrom, Verde"
+410,Junomon,Vírus,Extremo,Divindade,"Amarelo, Azul"
+411,Junomon HM,Vírus,Extremo,Divindade,"Amarelo, Azul"
+412,RustTyrannomon,Vírus,Extremo,Andróide,Vermelho
+413,Leviamon,Vírus,Extremo,Rei Maligno,"Azul, Vermelho"
+414,Lilithmon,Vírus,Extremo,Rei Maligno,Roxo
+415,Crusadermon,Vírus,Extremo,Cavaleiro Sagrado,Rosa
+416,Imperialdramon DM,Livre,Extremo,Dragão Ancestral,"Preto, Vermelho"
+417,Imperialdramon FM,Livre,Extremo,Homem Dragão Ancestral,"Preto, Vermelho"
+418,Vikemon,Livre,Extremo,Homem Fera,"Amarelo, Branco, Cinza"
+419,Valkyrimon,Livre,Extremo,Guerreiro,"Amarelo, Branco"
+420,Grankuwagamon,Livre,Extremo,Inseto,Preto
+421,Diaboromon,Desconhecido,Extremo,Não Identificado,Roxo
+422,Rapidmon (Armor),Vacina,Armadura,Cavaleiro Sagrado,Amarelo
+423,Magnamon,Livre,Armadura,Cavaleiro Sagrado,"Amarelo, Azul"
+424,KaiserGreymon,Variável,Híbrido,Guerreiro Dragão,Vermelho
+425,MagnaGarurumon,Variável,Híbrido,Andróide,"Azul, Branco"
+426,MagnaGarurumon (Detached),Variável,Híbrido,Andróide,"Azul, Branco"
+427,Alphamon: Ouryuken,Vacina,Extremo +,Sem Informações,"Amarelo, Preto"
+428,Craniamon + Enbarrmon,Vacina,Extremo +,Cavaleiro Sagrado,"Cinza, Roxo"
+429,Imperialdramon PM,Vacina,Extremo +,Cavaleiro Sagrado Ancestral,Branco
+430,Omegamon,Vacina,Extremo +,Cavaleiro Sagrado,Branco
+431,Omegamon Zwart,Vacina,Extremo +,Cavaleiro Sagrado,Preto
+432,Chaosmon,Vacina,Extremo +,Único,"Amarelo, Azul, Branco"
+433,Chaosmon: Valdur Arm,Vacina,Extremo +,Único,"Azul, Branco"
+434,Gracenovamon,Vacina,Extremo +,Galáxia,"Amarelo, Branco, Vermelho"
+435,ShineGreymon BM,Vacina,Extremo +,Dragão Brilhante,"Branco, Vermelho"
+436,Susanomon,Vacina,Extremo +,Divindade,"Azul, Vermelho"
+437,Jupitermon WM,Vacina,Extremo +,Divindade,Amarelo
+438,Ravemon BM,Vacina,Extremo +,Andróide,"Branco, Rosa"
+439,Examon,Dados,Extremo +,Cavaleiro Sagrado,Vermelho
+440,MirageGaogamon BM,Dados,Extremo +,Fera Cavaleira,"Amarelo, Azul"
+441,Rosemon BM,Dados,Extremo +,Fada,"Branco, Rosa"
+442,Titamon + SkullBaluchimon,Vírus,Extremo +,Divindade,"Cinza, Verde"
+443,Dukemon CM,Vírus,Extremo +,Cavaleiro Sagrado,"Branco, Vermelho"
+444,Beelzebumon BM,Vírus,Extremo +,Rei Maligno,Preto
+445,Belphemon RM,Vírus,Extremo +,Preguiça,"Marrom, Roxo"
+446,Mervamon,Vírus,Extremo +,Divindade,"Branco, Vermelho"
+447,Lucemon SM,Vírus,Extremo +,Deus Demônio,"Preto, Roxo"
+448,Armagemon,Desconhecido,Extremo +,Não Identificado,"Preto, Roxo"
+449,Agumon (Bond Of Bravery),Desconhecido,Extremo +,Não Identificado,"Azul, Laranja, Marrom"
+450,Apocalymon,Desconhecido,Extremo +,Não Identificado,"Amarelo, Azul"
+451,Gabumon (Bond Of Friendship),Desconhecido,Extremo +,Não Identificado,"Azul, Vermelho"
+452,CresGarurumon,Dados,Extremo,Fera Cavaleira,Amarelo
+453,Parallelmon,Vírus,Extremo,Mutante,"Amarelo, Roxo"
+454,BlitzGreymon,Vírus,Extremo,Andróide,Vermelho
+455,Omegamon Alter-B,Vírus,Extremo +,Cavaleiro Sagrado,Preto
+456,Omegamon Alter-S,Vírus,Extremo +,Cavaleiro Sagrado,"Amarelo, Branco, Vermelho"
+457,Omegamon Zwart Defeat,Vírus,Extremo +,Cavaleiro Sagrado Caído,Preto
+458,BanchoMamemon,Dados,Extremo,Mutante,"Cinza, Preto"
+459,BanchoLilymon,Dados,Extremo,Fada,"Preto, Rosa"
+460,BanchoGolemon,Vírus,Extremo,Mineral,"Cinza, Azul"
+461,BanchoStingmon,Livre,Extremo,Inseto,"Preto, Vermelho"
+462,Omegamon MM,Vacina,Extremo +,Cavaleiro Sagrado Brilhante,"Azul, Branco"
+463,UlforceVdramon X,Vacina,Extremo,Cavaleiro Sagrado X,"Azul, Roxo"
+464,Magnamon X,Vacina,Extremo,Cavaleiro Sagrado X,"Amarelo, Azul"
+465,Jesmon X,Dados,Extremo,Cavaleiro Sagrado X,"Amarelo, Vermelho"
+466,Dukemon X,Vírus,Extremo,Cavaleiro Sagrado X,"Amarelo, Cinza, Vermelho"
+467,Omegamon X,Vacina,Extremo +,Cavaleiro Sagrado X,"Amarelo, Azul, Branco"
+468,Agumon (Black),Vírus,Novato,Réptil,Preto
+469,Gabumon (Black),Vírus,Novato,Réptil,"Branco, Preto"
+470,Garurumon (Black),Vírus,Campeão,Fera,"Branco, Preto"
+471,Greymon (Blue),Vírus,Campeão,Dinossauro,Azul
+472,MetalGreymon (Blue),Vírus,Perfeito,Andróide,"Azul, Cinza"
+473,WereGarurumon (Black),Vírus,Perfeito,Homem Fera,"Preto, Verde"
+474,BlackWargreymon,Vírus,Extremo,Homem Dragão,Preto
+475,MetalGarurumon (Black),Vírus,Extremo,Andróide,"Branco, Preto"
+476,Terriermon (Assistant),Vacina,Novato,Fera,"Branco, Verde"
