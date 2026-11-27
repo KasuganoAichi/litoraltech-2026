@@ -239,7 +239,18 @@ Ao fim da partida, seja uma vitória ou derrota, será mostrado do jogador a res
 Baseado no site: https://digi-dle.com
 
 
-8. CONSIDERAÇÕES DE MANUTENÇÃO
+
+8. INSTALAÇÃO
+------------------------------
+Para executar este projeto é necessário baixar todos os arquivos deste repositório, com exceção do README.md,
+coloque todos dentro da mesma pasta e configure seu ambiente Python, será necessário instalar a Biblioteca
+PILLOW no ambiente Python, assim como o SQLite3 em seu máquina; em seguida extrai a pasta imgs do arquivo .zip;
+mantenha todos os arquivos na mesma pasta e execute somente o app.py no seu ambiente Python e com
+um compilador/interpretador a sua escolha.
+
+
+
+9. CONSIDERAÇÕES DE MANUTENÇÃO
 ------------------------------
 
 As responsabilidades da aplicação devem permanecer separadas entre apresentação, persistência
@@ -249,4 +260,3 @@ das consultas em digimon_dao.py e alterações das comparações em logicawordle
 Os nomes das imagens devem utilizar a mesma padronização aplicada aos nomes dos Digimon.
 Novos registros devem manter a estrutura definida no arquivo base_dados_digimon.csv e na
 tabela digimon do banco SQLite.
-
